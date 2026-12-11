@@ -290,7 +290,7 @@ Non sono inoltre requisiti della 1.0, e sono trattati come questioni aperte in �
 - **CA-R9.3** — Dopo la risposta, l'Inquilino vede il video, parla in full-duplex, può disattivare audio/video e chiudere la chiamata.
 - **CA-R9.4** — Dall'app l'Inquilino apre la porta, imposta la disponibilità, consulta i messaggi di assenza e lo storico dei propri accessi.
 - **CA-R9.5** — Se l'utente nega il permesso alle notifiche, l'app lo avvisa e resta utilizzabile in primo piano; la chiamata non è garantita in background.
-- **CA-R9.6** — In 1.0 un account ha un solo device primario per le chiamate; device aggiuntivi sono possibili solo con `AF-02` (`D-16`).
+- **CA-R9.6** — In 1.0 un account ha un solo device primario per le chiamate; ulteriori device che devono ricevere chiamate sono possibili solo con `AF-02` (`D-16`).
 - **CA-R9.7** — Le credenziali sono conservate in modo sicuro e la disconnessione da un device revoca la sessione; la gestione di più device è aperta (`Q-07`).
 - **CA-R9.8** — Gli aggiornamenti dell'app seguono i canali degli store; la policy è aperta (`Q-19`).
 
@@ -1078,7 +1078,7 @@ Le decisioni seguenti sono vincolanti per la release 1.0 e per i documenti succe
 | D-13 | Privacy by design obbligatoria in 1.0: retention configurabile, mascheramento, cancellazione, nessun contenuto nei log. | Il trattamento di video e messaggi richiede conformità GDPR dal primo rilascio. |
 | D-14 | OTA firmato con verifica, distribuzione a scaglioni e rollback automatico. | Riduce il rischio di brick e di firmware non autorizzato. |
 | D-15 | L'inoltro della Portineria è assistito; se l'inquilino non risponde, la chiamata torna alla Portineria. | Evita di perdere il visitatore durante un trasferimento. |
-| D-16 | In 1.0 un account ha un solo device primario; più device solo con `AF-02`. | Semplifica l'instradamento e la privacy; lo squillo parallelo è un'evoluzione. |
+| D-16 | In 1.0 un account ha un solo device primario; ulteriori device che ricevono chiamate solo con `AF-02`. | Semplifica l'instradamento e la privacy; lo squillo parallelo è un'evoluzione. |
 | D-17 | L'interfaccia è in italiano per impostazione predefinita; l'inglese e le altre lingue arrivano con `AF-07` in 1.1. | Coerente con la convenzione “documenti e testi UI in italiano”. |
 | D-18 | Retention predefinita: 12 mesi per i log, 30 giorni per i messaggi di assenza. | Valori prudenti e modificabili; da confermare con la valutazione legale (`Q-04`). |
 | D-19 | Il piano 1.0 supporta al massimo 99 appartamenti e 9 numerazioni per appartamento. | Conseguenza diretta del formato scelto; l'estensione è dichiarata in `Q-05` e `Q-06`. |
