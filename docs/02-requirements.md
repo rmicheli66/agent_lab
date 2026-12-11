@@ -575,8 +575,11 @@ La relazione è biunivoca: da `N` si ricava `A = N / 10` (parte intera) e `P = N
 | **302** | Seconda numerazione dell'appartamento 30, per esempio la figlia; chiama il device assegnato. |
 | **303** | Terza numerazione dell'appartamento 30; se non è assegnata, la chiamata ricade sull'appartamento 30. |
 | **051** | Prima numerazione dell'appartamento 05. |
+| **011** | Prima numerazione dell'appartamento 01. |
 | **999** | Nona numerazione dell'appartamento 99; è il valore massimo del piano 1.0. |
 | **0** | Portineria. |
+
+**Regola di digitazione.** La lunghezza del numero decide il namespace: `11` è l'appartamento 11, mentre `011` è la numerazione 1 dell'appartamento 01. La directory e la ricerca per nome evitano l'ambiguità; l'interfaccia mostra sempre il numero completo con lo zero iniziale per le numerazioni degli appartamenti 01–09.
 
 **Esempio completo.** Nel condominio, l'appartamento 30 ha tre numerazioni:
 
