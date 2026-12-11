@@ -587,7 +587,7 @@ La relazione è biunivoca: da `N` si ricava `A = N / 10` (parte intera) e `P = N
 - `302` assegnata alla figlia, sul suo smartphone;
 - `303` non assegnata.
 
-Il visitatore digita `301`: squilla lo smartphone della moglie. Se la moglie non risponde, la chiamata segue la disponibilità dell'appartamento e, se non c'è risposta, può lasciare un messaggio (`R4`). Se il visitatore digita `30`, squilla il device primario dell'appartamento 30. Se digita `303`, la numerazione non è assegnata e la chiamata ricade sull'appartamento 30, cioè sul device primario. Se il visitatore digita `0`, chiama la Portineria.
+Il visitatore digita `301`: squilla lo smartphone della moglie. Se la moglie non risponde, la chiamata non passa automaticamente al device primario: dopo il timeout il visitatore può lasciare un messaggio (`R4`). Se il visitatore digita `30`, squilla il device primario dell'appartamento 30. Se digita `303`, la numerazione non è assegnata e la chiamata ricade sull'appartamento 30, cioè sul device primario. Se il visitatore digita `0`, chiama la Portineria.
 
 ### 6.3 Perché due cifre per l'appartamento
 
